@@ -1,1 +1,1 @@
-Welcome to the LaanLab-SATAY-DataAnalysis wiki!
+Welcome to the Transposonmapper wiki!

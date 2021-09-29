@@ -48,6 +48,7 @@ Materials were compiled by Ashley Cryan and Maurits Kok of the [TU Delft Digital
 
 ## Modular Code and testing
 * [Writing tests](https://coderefinery.github.io/testing/) - lesson from CodeRefinery on automated testing
+* [Video testing lesson](https://www.youtube.com/watch?v=s72AqTTi_Y8) - recording from software testing workshop by Code Refinery
 * [Modular coding](http://cicero.xyz/v3/remark/0.14.0/github.com/coderefinery/modular-code-development/master/talk.md/#1) - slides on modular code from Code Refinery
 
 ## Docker
@@ -58,15 +59,8 @@ Materials were compiled by Ashley Cryan and Maurits Kok of the [TU Delft Digital
 ## VSCode 
 * [Setting up VSCode for Linux](https://docs.microsoft.com/en-us/windows/wsl/tutorials/wsl-vscode) - guide to getting started using VSCode with Windows Subsystem for Linux
 
-## Plotly
-* [Getting Started with Plotly](https://plotly.com/python/getting-started/) - The plotly Python library is an interactive, open-source plotting library that supports over 40 unique chart types covering a wide range of statistical, financial, geographic, scientific, and 3-dimensional use-cases
-* [Plotly Python Open Source Graphing Library](https://plotly.com/python/) - Examples of how to make line plots, scatter plots, area charts, bar charts, error bars, box plots, histograms, heatmaps, subplots, multiple-axes, polar charts, and bubble charts
-* [Heatmaps with Plotly](https://plotly.com/python/heatmaps/) - How to make Heatmaps in Python with Plotly
-
-## Ipywidgets
-* [Ipywidgets documentation](https://ipywidgets.readthedocs.io/en/latest/) - ipywidgets, also known as jupyter-widgets or simply widgets, are interactive HTML widgets for Jupyter notebooks and the IPython kernel.
-* [Introduction to ipywidgets](https://www.youtube.com/watch?v=wb6k_T4rKBQ) - in this tutorial video, learn about ipywidgets, a Python library for building interactive HTML widgets for your Jupyter browser.
-* [Ipywidgets Interact Function | ipywidgets Examples of Slider, Dropdown, Checkbox, Text Box](https://www.youtube.com/watch?v=vtC5laIgMJc) - Video demo on how to make an ipywidgets slider, ipywidgets dropdown, ipywidgets checkbox, or an ipywidgets text box using Python code.
+## Continuous Integration
+* [GitHub Actions introduction course](https://lab.github.com/githubtraining/github-actions:-hello-world) - an introductory course from GitHub on how to use GitHub Actions
 
 ## Reproducible Research
 * [Reproducible Research material from Code Refinery](https://coderefinery.github.io/reproducible-research/) - demonstrates how version control, workflows, containers, and package managers can be used to record reproducible environments and computational steps

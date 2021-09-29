@@ -21,3 +21,6 @@
 
 **Git and GitHub**
 * [Branch Management](https://github.com/SATAY-LL/Transposonmapper/wiki/Branch-Management)
+
+**Resources**
+* [Developer Curriculum](https://github.com/SATAY-LL/Transposonmapper/wiki/Developer-Curriculum)

@@ -1,6 +1,6 @@
 **Project details**
 * [Genetic Interactions Pipeline](https://github.com/SATAY-LL/Transposonmapper/wiki/Home)
-* [DCC Project Goals](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/Project-Goals)
+* [DCC Project Goals](https://github.com/SATAY-LL/Transposonmapper/wiki/Project-Goals)
 
 **FAIR**
 * [Fair Checklist](https://github.com/leilaicruz/LaanLab-SATAY-DataAnalysis/wiki/FAIR-Checklist)

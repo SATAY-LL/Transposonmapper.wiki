@@ -76,20 +76,5 @@ While you're refactoring the code base to make it more modular, you might find b
 ### Remove commented out code
 Commented out code is confusing. It bloats the codebase and makes it difficult to follow the true execution paths of the code. It also gets in the way of genuine comments, which can become lost in a sea of out of date code lines. Since the code base is under version control, there is no risk of losing the code. Just give the commit where you delete the comments a suitable name and they will be easy to find.
 
-### Remove unneeded comments
-
-
-### Use comprehensions instead of for loops
-
-### Ternary Operator
-
-### Use enumerate() instead of range()
-
-### Join iterables with zip()
-
-### Use assignment expression
-
-
-
 ### Resources
 - https://realpython.com/python-modules-packages/

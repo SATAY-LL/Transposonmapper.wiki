@@ -47,7 +47,7 @@ Materials were compiled by Ashley Cryan and Maurits Kok of the [TU Delft Digital
 * [Can You Speak Python?](https://github.com/wmvanvliet/gizmo) - test your knowledge of some important features of the Python programming language and the NumPy and Pandas libraries
 
 ## Modular Code and testing
-* [Testing lesson](https://coderefinery.github.io/testing/) - lesson from CodeRefinery on automated testing
+* [Writing tests](https://coderefinery.github.io/testing/) - lesson from CodeRefinery on automated testing
 * [Modular coding](http://cicero.xyz/v3/remark/0.14.0/github.com/coderefinery/modular-code-development/master/talk.md/#1) - slides on modular code from Code Refinery
 
 ## Docker

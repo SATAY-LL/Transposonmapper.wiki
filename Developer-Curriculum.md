@@ -1,7 +1,7 @@
 ## How to use this curriculum
 These materials represent an abbreviated and targeted curriculum designed to help you develop and maintain the Transposonmapper repository and code base. All of the resources listed below are free to access and use, and supplementary material like video lessons has been added where possible and relevant. 
 
-Materials were compiled by Ashley Cryan and Maurits Kok of the [TU Delft Digital Competence Centre](https://www.tudelft.nl/library/library-voor-onderzoekers/library-voor-onderzoekers/onderzoek-starten/dcc), with input from other DCC members Niket Agrawal, Jose Urra Llanusa, and Manuel Garcia Alvarez. The curriculum was compiled in September 2021.
+Materials were compiled by Maurits Kok and Ashley Cryan of the [TU Delft Digital Competence Centre](https://www.tudelft.nl/library/library-voor-onderzoekers/library-voor-onderzoekers/onderzoek-starten/dcc), with input from other DCC members Niket Agrawal, Jose Urra Llanusa, and Manuel Garcia Alvarez. The curriculum was compiled in September 2021.
 
 ## Bash
 * [What is Bash?](https://opensource.com/resources/what-bash) - of all the shells available, Bash is one of the most popular, the most powerful, and the most friendly

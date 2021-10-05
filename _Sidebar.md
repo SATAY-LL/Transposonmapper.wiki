@@ -2,6 +2,7 @@
 * [Genetic Interactions Pipeline](https://github.com/SATAY-LL/Transposonmapper/wiki/Home)
 * [DCC Project Goals](https://github.com/SATAY-LL/Transposonmapper/wiki/Project-Goals)
 * [Software Maintenance Plan](https://github.com/SATAY-LL/Transposonmapper/wiki/Software-Maintenance-Plan)
+* [Knowledge Transfer Workshop](https://github.com/SATAY-LL/Transposonmapper/wiki/Knowledge-Transfer-Workshop)
 
 **FAIR**
 * [Fair Checklist](https://github.com/SATAY-LL/Transposonmapper/wiki/FAIR-Checklist)
